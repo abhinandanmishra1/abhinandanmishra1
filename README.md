@@ -6,13 +6,13 @@ I'm a full-stack engineer who enjoys scalable systems, clean UI, and tools that 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://abhinandanmishra.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/abhinandanmishra1)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/abhinandanmishra1/)
-[![Learning](https://img.shields.io/badge/Learning-059669?style=flat-square)](https://abhinandanmishra.in/learning)
 
 ### Things I've built
 
 - **[SDE Forge](https://sdeforge.com)**: AI-powered interview prep for software engineers, with mock interviews, DSA sheets and system design lessons
 - **[CodePad](https://codepad.abhinandanmishra.in)**: multi-language cloud IDE that runs code in Docker sandboxes, queued with Redis and BullMQ
 - **[Lore](https://github.com/abhinandanmishra1/lore)**: gives Claude a searchable memory of why your software was built the way it was
+- **[Engineering Handbooks](https://abhinandanmishra.in/learning)**: free, in-depth guides to system design, low-level design, DSA, frontend and behavioural skills
 
 ### Experience
 
