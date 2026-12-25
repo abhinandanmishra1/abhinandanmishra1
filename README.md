@@ -1,10 +1,18 @@
-# 🚀 Abhinandan Mishra
+# Hi, I'm Abhinandan 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=abhinandanmishra1&color=blue&style=flat-square)
+**Software Engineer II at [Project44](https://www.project44.com/)** and co-founder of **[SDE Forge](https://sdeforge.com)**, based in Bengaluru.
+I'm a full-stack engineer who enjoys scalable systems, clean UI, and tools that make developers faster. I also [write technical articles](https://abhinandanmishra.in/articles), mostly on system design, React and databases.
 
-**Software Engineer II at [Project44](https://www.project44.com/)** — full-stack engineer focused on scalable systems, clean UI/UX, and developer productivity. I also write technical articles at **[abhinandanmishra.in](https://abhinandanmishra.in/articles)**.
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://abhinandanmishra.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/abhinandanmishra1)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/abhinandanmishra1/)
+[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://abhinandanmishra1.hashnode.dev/)
 
----
+### Things I've built
+
+- **[SDE Forge](https://sdeforge.com)**: AI-powered interview prep for software engineers, with mock interviews, DSA sheets and system design lessons
+- **[CodePad](https://codepad.abhinandanmishra.in)**: multi-language cloud IDE that runs code in Docker sandboxes, queued with Redis and BullMQ
+- **[Lore](https://github.com/abhinandanmishra1/lore)**: gives Claude a searchable memory of why your software was built the way it was
 
 ### Experience
 
@@ -15,33 +23,17 @@
 | Specialist Programmer | Infosys | Oct 2023 – Feb 2025 |
 | Software Engineer | Cosmocloud | Jan 2023 – Oct 2023 |
 
----
+### Tech stack
 
-### Tech Stack
-
-| Category | Technologies |
+| Area | Technologies |
 | :--- | :--- |
 | **Frontend** | React, Next.js, Angular, TypeScript, JavaScript, CSS |
 | **Backend** | Java (Spring Boot), Node.js (Express, NestJS), Python (FastAPI), .NET Core, Kafka |
-| **AI** | MCP Servers, Multi-agent systems |
+| **AI** | LangGraph, LangChain, MCP servers, multi-agent systems, RAG |
 | **Data & Cloud** | PostgreSQL, MySQL, MongoDB, Redis, Firebase, Docker, Kubernetes, Azure, AWS, GCP, Vercel |
 
----
+### Outside work
 
-### Hobbies & Interests
+Badminton, table tennis, movies and anime. Big Naruto fan. 🍥
 
-1. Building solutions & automating workflows
-2. Reading tech articles & learning how things work
-3. Watching movies, anime & web series *(big Naruto fan!)*
-4. Playing Badminton & Table Tennis
-
-![naruto](https://github.com/user-attachments/assets/a1d4cc6a-04ff-4e5f-8d21-2dd45538839c)
-
----
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhinandanmishra1)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/abhinandanmishra1/)
-[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?logo=hashnode&logoColor=white)](https://abhinandanmishra1.hashnode.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-red?style=flat&logo=vercel)](https://abhinandanmishra.in)
+<img src="https://github.com/user-attachments/assets/a1d4cc6a-04ff-4e5f-8d21-2dd45538839c" alt="Naruto" width="360">
