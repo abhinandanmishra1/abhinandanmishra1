@@ -1,70 +1,47 @@
-# 🚀 Abhinandan Mishra | Software Engineer  
+# 🚀 Abhinandan Mishra
 
-![Profile Views](https://komarev.com/ghpvc/?username=abhinandanmishra1&color=blue&style=flat-square)  
+![Profile Views](https://komarev.com/ghpvc/?username=abhinandanmishra1&color=blue&style=flat-square)
 
-👋 Hi, I'm **Abhinandan Mishra**, a Software Engineer at **Project44**, focused on building **scalable, high-performance applications** using modern web technologies.
-
-I enjoy solving complex engineering problems, designing efficient systems, and sharing what I learn through **technical articles and open-source contributions**.
-
-🔹 **Full-Stack Engineer** with strong expertise in **Frontend and Backend Development** <br>
-🔹 Interested in **Scalable Systems, System Design, and Developer Productivity** <br>
-🔹 Passionate about crafting **clean UI/UX and performant applications** <br>
-🔹 I write technical articles at **[blog.abhinandanmishra.in](https://blog.abhinandanmishra.in)** <br>
-
+**Software Engineer II at [Project44](https://www.project44.com/)** — full-stack engineer focused on scalable systems, clean UI/UX, and developer productivity. I also write technical articles at **[abhinandanmishra.in](https://abhinandanmishra.in/articles)**.
 
 ---
 
-### 🔹 Experience
+### Experience
 
-| Role / Position          | Company       | Duration                                    | Details       |
-| ------------------------ | ------------- | ------------------------------------------- | ------------- |
-| **Software Engineer II** | **Project44** | **March 2026 – Present**                    | **Full-time** |
-| Software Engineer I      | Project44     | Feb 2025 – Mar 2026                         | Full-time     |
-| Specialist Programmer    | Infosys       | Oct 2023 – Feb 2025                         | Full-time     |
-| Software Engineer        | Cosmocloud    | Jan 2023 – Oct 2023                         | Full-time     |
-
+| Role | Company | Duration |
+| :--- | :--- | :--- |
+| **Software Engineer II** | **Project44** | Mar 2026 – Present |
+| Software Engineer I | Project44 | Feb 2025 – Mar 2026 |
+| Specialist Programmer | Infosys | Oct 2023 – Feb 2025 |
+| Software Engineer | Cosmocloud | Jan 2023 – Oct 2023 |
 
 ---
 
-### 🔹 Tech Stack
+### Tech Stack
 
-| Category       | Technologies                                                                      |
-| -------------- | --------------------------------------------------------------------------------- |
-| Frontend       | React.js, JavaScript, TypeScript, Next.js, Angular, CSS                           |
-| Backend        | Java & Spring Boot, Node.js & Express, Python & FastAPI, NestJS, .NET Core, Kafka |
-| AI             | MCP Servers, Multi-agent systems                                 |
-| Databases      | PostgreSQL, MySQL, MongoDB, Firebase, Redis                                       |
-| DevOps & Cloud | Docker, Kubernetes, Microsoft Azure, AWS, Vercel, Google Cloud Run                |
-| Other Tools    | Git                                                                               |
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React, Next.js, Angular, TypeScript, JavaScript, CSS |
+| **Backend** | Java (Spring Boot), Node.js (Express, NestJS), Python (FastAPI), .NET Core, Kafka |
+| **AI** | MCP Servers, Multi-agent systems |
+| **Data & Cloud** | PostgreSQL, MySQL, MongoDB, Redis, Firebase, Docker, Kubernetes, Azure, AWS, GCP, Vercel |
 
-## 📚 Recent Blog Posts  
-🚀 [Exploring System Design Concepts](https://blog.abhinandanmishra.in/categories/system-design)  
-🎯 [Advanced React Patterns You Should Know](https://blog.abhinandanmishra.in/categories/react)  
+---
 
-## 🤝 Contributions
+### Hobbies & Interests
 
-I love collaborating and contributing to open-source projects. Here are some contributions I'm proud of:
+1. Building solutions & automating workflows
+2. Reading tech articles & learning how things work
+3. Watching movies, anime & web series *(big Naruto fan!)*
+4. Playing Badminton & Table Tennis
 
-**Leetcode Problems Contributions**
-- [Missing Test Case - 134. Gas Station](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/6086)
-- [Missing Test Case - 381. Insert Delete GetRandom O(1) - Duplicates allowed](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/6395)
-- [Missing Test Case - 796. Rotate String](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/6569)
-- [Problem Statement Update - 28. Implement strStr()](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/6724)
+![naruto](https://github.com/user-attachments/assets/a1d4cc6a-04ff-4e5f-8d21-2dd45538839c)
 
-## 📬 Connect with Me  
+---
+
+### Connect
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhinandanmishra1)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/abhinandanmishra1/)
 [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?logo=hashnode&logoColor=white)](https://abhinandanmishra1.hashnode.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-red?style=flat&logo=vercel)](https://abhinandanmishra.in)  
-
-## Hobby
-### Reading Articles
-<a href="https://app.daily.dev/abhinandanmishra1"><img src="https://api.daily.dev/devcards/v2/yLZZtMTP7pVQoHJ2lldbI.png?type=wide&r=hfp" width="652" alt="Abhinandan Mishra's Dev Card"/></a>
-
-### Watching movies, anime and web series
-
-![nauto](https://github.com/user-attachments/assets/a1d4cc6a-04ff-4e5f-8d21-2dd45538839c)
-
-### Playing Badminton, Table Tennis
-
-Let's connect and collaborate on exciting projects...🚀
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-red?style=flat&logo=vercel)](https://abhinandanmishra.in)
